@@ -1,0 +1,64 @@
+/* Global theme colors - Safaricom Ethiopia theme */
+:root {
+  --primary: #008C44;   /* Safaricom Green */
+  --secondary: #E60000; /* Safaricom Red */
+  --accent: #FFFFFF;    /* White */
+  --bg-dark: #121212;   /* Dark background */
+  --bg-light: #fafafa;  /* Light background */
+  --text-dark: #121212; /* Dark text */
+  --text-light: #ffffff; /* Light text */
+}
+
+/* Global styles */
+body {
+  font-family: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+/* Gradient effect for buttons */
+.gradient-btn {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  transition: all 0.3s ease;
+}
+
+.gradient-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 140, 68, 0.2);
+}
+
+/* Glowing effect for accent elements */
+.glow-effect {
+  box-shadow: 0 0 10px var(--accent);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

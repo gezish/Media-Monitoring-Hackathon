@@ -1,0 +1,133 @@
+/* Chatbot specific styles */
+
+.chatbot-container {
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.chatbot-toggle {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s ease;
+}
+
+.chatbot-toggle:hover {
+  transform: scale(1.05);
+}
+
+.chatbot-window {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  animation: slide-up 0.3s ease;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chatbot-message {
+  transition: all 0.2s ease;
+  max-width: 85%;
+}
+
+.user-message {
+  background-color: #4338ca;
+  color: white;
+  border-radius: 18px 18px 0 18px;
+}
+
+.bot-message {
+  background-color: #2d3748;
+  color: white;
+  border-radius: 18px 18px 18px 0;
+}
+
+.feedback-message {
+  background-color: #1a202c;
+  border: 1px solid #4a5568;
+  color: white;
+  border-radius: 10px;
+}
+
+.message-metadata {
+  font-size: 0.75rem;
+  color: #a0aec0;
+}
+
+.typing-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.typing-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #a0aec0;
+  border-radius: 50%;
+  margin: 0 3px;
+  animation: typing-bounce 1.4s infinite ease-in-out both;
+}
+
+.typing-dot:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typing-bounce {
+  0%, 80%, 100% {
+    transform: scale(0.6);
+    opacity: 0.6;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.chatbot-input {
+  border: none;
+  border-top: 1px solid #4a5568;
+  padding: 12px;
+  resize: none;
+}
+
+.chatbot-input:focus {
+  outline: none;
+  border-color: #4c51bf;
+}
+
+.send-button {
+  transition: all 0.2s ease;
+}
+
+.send-button:hover {
+  background-color: #3c366b;
+}
+
+/* Custom scrollbar for the chat window */
+.chat-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+  background: #1a202c;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+  background-color: #4a5568;
+  border-radius: 20px;
+}

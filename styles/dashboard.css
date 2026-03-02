@@ -1,0 +1,215 @@
+/* Dashboard specific styles */
+
+/* Dashboard cards hover effect */
+.dashboard-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(98, 0, 234, 0.1);
+}
+
+/* Media source items hover effect */
+.media-item {
+  transition: border-color 0.3s ease, transform 0.2s ease;
+}
+
+.media-item:hover {
+  border-color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+/* Sentiment indicator animation */
+@keyframes pulse {
+  0% { opacity: 0.7; }
+  50% { opacity: 1; }
+  100% { opacity: 0.7; }
+}
+
+.sentiment-indicator {
+  animation: pulse 2s infinite;
+}
+
+/* Chart tooltips */
+.chart-tooltip {
+  background-color: #252525;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 8px 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-size: 12px;
+  z-index: 1000;
+}
+
+/* Alert badges animation */
+@keyframes alertBlink {
+  0% { opacity: 0.7; }
+  50% { opacity: 1; }
+  100% { opacity: 0.7; }
+}
+
+.alert-badge-high {
+  animation: alertBlink 1s infinite;
+  background-color: rgba(255, 1, 102, 0.2);
+  color: #FF0166;
+}
+
+/* Custom scrollbar for content panels */
+.content-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.content-panel::-webkit-scrollbar-track {
+  background: #1E1E1E;
+}
+
+.content-panel::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+.content-panel::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+/* Language selector styles */
+.language-menu {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform-origin: bottom center;
+}
+
+.language-menu.open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.language-menu.closed {
+  opacity: 0;
+  transform: translateY(-10px) scale(0.95);
+  pointer-events: none;
+}
+
+/* Tag cloud styles */
+.tag-cloud-tag {
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.tag-cloud-tag:hover {
+  transform: scale(1.1);
+}
+
+/* Report templates card styles */
+.report-template-card {
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.report-template-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--secondary);
+}
+
+/* Table row hover effects */
+.hover-row {
+  transition: background-color 0.2s ease;
+}
+
+.hover-row:hover {
+  background-color: rgba(98, 0, 234, 0.05);
+}
+
+/* Activity log entry animation */
+.activity-log-entry {
+  animation: fadeInDown 0.5s ease;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-card {
+    min-width: 100%;
+  }
+}
+
+/* Button transitions */
+.action-button {
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.action-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal animations */
+.modal-container {
+  animation: modalFadeIn 0.3s ease;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Filter badges */
+.filter-badge {
+  transition: background-color 0.2s ease;
+}
+
+.filter-badge:hover {
+  background-color: rgba(98, 0, 234, 0.2);
+}
+
+/* Media source logo previews */
+.logo-preview {
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+  position: relative;
+}
+
+.logo-preview:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 229, 255, 0.2);
+}
+
+/* Delete confirmation modal */
+.delete-modal-backdrop {
+  backdrop-filter: blur(4px);
+  transition: all 0.3s ease;
+}
+
+.delete-modal {
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Media source card animations */
+.media-source-card {
+  transition: all 0.3s ease;
+}
+
+.media-source-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 229, 255, 0.15);
+  border-color: rgba(0, 229, 255, 0.4);
+}
